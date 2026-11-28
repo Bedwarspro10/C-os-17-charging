@@ -1,1 +1,7 @@
-
+<resources>
+    <string name="app_name">ColorOS 17 Charge FX</string>
+    <string name="accessibility_label">Charge FX lock screen overlay</string>
+    <string name="accessibility_description">Lets Charge FX draw the charging animation above the lock screen. It never reads your screen content.</string>
+    <string name="fgs_channel_name">Charge FX service</string>
+    <string name="fgs_title">Waiting for the charger</string>
+</resources>
