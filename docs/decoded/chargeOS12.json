@@ -1,1 +1,305 @@
-
+{
+    "Global": {
+        "Camera": {
+            "Perspective": true,
+            "Position": [0.0, 0.0, -7.199999809265137],
+            "Rotation": [0.0, 0.0, 0.0]
+        },
+        "EmitterCount": 4,
+        "EmitterIndex": 1
+    },
+    "System": [{
+            "emitterType": 4,
+            "renderType": 0,
+            "Emitter Property": {
+                "type": 4,
+                "Lap0": [36.0, 0.0, 1.0, 1.0],
+                "Lap1": [36.0, 0.0, 1.0, 0.8999999761581421],
+                "Lap2": [18.0, 0.18000000715255738, 1.0, 0.800000011920929],
+                "Lap3": [18.0, 0.15000000596046449, 0.699999988079071, 0.699999988079071],
+                "Lap4": [18.0, 0.17000000178813935, 0.699999988079071, 0.6000000238418579],
+                "Lap5": [9.0, 0.3499999940395355, 0.699999988079071, 0.5],
+                "Lap6": [0.0, 0.10000000149011612, 0.699999988079071, 0.0],
+                "position": [0.0, 0.0, 0.0],
+                "rotation": [0.0, 0.0, 0.0],
+                "scale": [1.0, 1.0, 1.0],
+                "spawnRate": 135,
+                "isRegular": true,
+                "isAlwaysExist": true,
+                "emitDuration": 1,
+                "gridCount": [1, 1, 1],
+                "color": {
+                    "random": false,
+                    "min": [1.0, 1.0, 1.0, 1.0],
+                    "max": [1.0, 1.0, 1.0, 1.0]
+                },
+                "speed": {
+                    "random": false,
+                    "min": [0.0, 0.0, 0.0],
+                    "max": [0.0, 0.0, 0.0]
+                },
+                "lifeTime": {
+                    "random": false,
+                    "min": 60,
+                    "max": 120
+                },
+                "size": {
+                    "random": false,
+                    "min": 0.8999999761581421,
+                    "max": 0.20000000298023225
+                },
+                "seed": 20329
+            },
+            "ParticleEffect": [{
+                    "EffectType": "Scale Size",
+                    "scale": [0.8999999761581421, 0.05000000074505806, 1.399999976158142],
+                    "speed": 0.00800000037997961,
+                    "shaderName": "effect_scaleSize"
+                }, {
+                    "EffectType": "RotateByLap",
+                    "Lap0": [0.0, 0.0, 1.0, -0.4000000059604645],
+                    "Lap1": [0.0, 0.0, 1.0, -1.0],
+                    "Lap2": [0.0, 0.0, 1.0, -1.5],
+                    "Lap3": [0.0, 0.0, 1.0, 0.6000000238418579],
+                    "Lap4": [0.0, 0.0, 1.0, 0.30000001192092898],
+                    "Lap5": [0.0, 0.0, 1.0, 0.0],
+                    "Lap6": [0.0, 0.0, 1.0, 0.0]
+                }],
+            "Event Handle": {},
+            "RenderProperty": {
+                "renderType": 0,
+                "animation": false,
+                "texPath": "white.astc",
+                "texUV": [0.0, 0.0, 1.0, 1.0],
+                "texNextUV": [0.0, 0.0, 1.0, 1.0],
+                "texAnimationRate": 0.0,
+                "scaleSize": 1.0,
+                "Guides": false,
+                "spin": {
+                    "enabled": false,
+                    "spinSpeed": [0.0, 0.0, 1.0]
+                }
+            }
+        }, {
+            "emitterType": 7,
+            "renderType": 1,
+            "Emitter Property": {
+                "type": 7,
+                "position": [0.0, 0.0, 0.0],
+                "rotation": [0.0, 0.0, 0.0],
+                "scale": [0.0, 0.0, 0.0],
+                "spawnRate": 0,
+                "isRegular": false,
+                "isAlwaysExist": true,
+                "emitDuration": 0,
+                "gridCount": [1, 1, 1],
+                "color": {
+                    "random": false,
+                    "min": [0.0, 0.0, 0.0, 0.0],
+                    "max": [0.0, 0.0, 0.0, 0.0]
+                },
+                "speed": {
+                    "random": false,
+                    "min": [0.0, 0.0, 0.0],
+                    "max": [0.0, 0.0, 0.0]
+                },
+                "lifeTime": {
+                    "random": false,
+                    "min": 0,
+                    "max": 0
+                },
+                "size": {
+                    "random": false,
+                    "min": 0.0010000000474974514,
+                    "max": 1.0
+                },
+                "seed": 0
+            },
+            "ParticleEffect": [],
+            "Event Handle": {},
+            "RenderProperty": {
+                "renderType": 1,
+                "modelPath": "flash.obj",
+                "animation": true,
+                "texPath": "white.astc",
+                "texUV": [0.0, 0.0, 1.0, 1.0],
+                "texNextUV": [0.0, 0.0, 1.0, 1.0],
+                "texAnimationRate": 0.0,
+                "scaleSize": 1.0,
+                "Guides": false,
+                "spin": {
+                    "enabled": false,
+                    "spinSpeed": [0.0, 0.0, 1.0]
+                }
+            },
+            "Animation": [{
+                    "Translate": {
+                        "startPosition": [0.0, -2.0, 0.0],
+                        "endPosition": [0.0, 0.0, 0.0]
+                    },
+                    "Scale": {
+                        "startScale": [0.0, 0.0, 0.0],
+                        "endScale": [0.09000000357627869, 0.09000000357627869, 0.09000000357627869]
+                    },
+                    "Rotate": {
+                        "startRotation": [0.0, 160.0, 0.0],
+                        "endRotation": [0.0, 0.0, 0.0]
+                    },
+                    "Alpha": {
+                        "startAlpha": 1.0,
+                        "endAlpha": 1.0
+                    },
+                    "Bezier": {
+                        "controlPoint": [0.27000001072883608, 0.0, 0.4000000059604645, 1.0]
+                    },
+                    "FrameTime": {
+                        "startFrame": 0,
+                        "duration": 69
+                    }
+                }, {
+                    "Scale": {
+                        "startScale": [0.09000000357627869, 0.09000000357627869, 0.09000000357627869],
+                        "endScale": [0.017999999225139619, 0.017999999225139619, 0.009999999776482582]
+                    },
+                    "Rotate": {
+                        "startRotation": [0.0, 0.0, 0.0],
+                        "endRotation": [0.0, -280.0, 0.0]
+                    },
+                    "Alpha": {
+                        "startAlpha": 1.0,
+                        "endAlpha": 0.0
+                    },
+                    "Bezier": {
+                        "controlPoint": [0.46000000834465029, 0.0, 0.8500000238418579, 0.5]
+                    },
+                    "FrameTime": {
+                        "startFrame": 72,
+                        "duration": 33
+                    }
+                }, {
+                    "Alpha": {
+                        "startAlpha": 1.0,
+                        "endAlpha": 0.0
+                    },
+                    "Bezier": {
+                        "controlPoint": [0.33000001311302187, 0.0, 0.6700000166893005, 1.0]
+                    },
+                    "FrameTime": {
+                        "startFrame": 72,
+                        "duration": 33
+                    }
+                }]
+        }, {
+            "emitterType": 5,
+            "renderType": 0,
+            "Emitter Property": {
+                "type": 5,
+                "position": [0.0, 0.0, 0.0],
+                "rotation": [0.0, 0.0, 0.0],
+                "scale": [1.0, 1.0, 1.0],
+                "spawnRate": 1,
+                "isRegular": true,
+                "isAlwaysExist": true,
+                "emitDuration": 1,
+                "gridCount": [1, 1, 1],
+                "color": {
+                    "random": false,
+                    "min": [1.0, 1.0, 1.0, 1.0],
+                    "max": [1.0, 1.0, 1.0, 1.0]
+                },
+                "speed": {
+                    "random": false,
+                    "min": [0.0, 0.0, 0.0],
+                    "max": [0.0, 0.0, 0.0]
+                },
+                "lifeTime": {
+                    "random": false,
+                    "min": 60,
+                    "max": 120
+                },
+                "size": {
+                    "random": false,
+                    "min": 1.2999999523162842,
+                    "max": 0.20000000298023225
+                },
+                "seed": 30900
+            },
+            "ParticleEffect": [{
+                    "EffectType": "Scale Size",
+                    "scale": [17.5, 2.0, 1.0],
+                    "speed": 0.004900000058114529,
+                    "shaderName": "effect_scaleSize"
+                }],
+            "Event Handle": {},
+            "RenderProperty": {
+                "renderType": 0,
+                "animation": false,
+                "texPath": "inner.astc",
+                "texUV": [0.0, 0.0, 0.5, 0.5],
+                "texNextUV": [0.33000001311302187, 0.0, 0.33000001311302187, 1.0],
+                "texAnimationRate": 0.0,
+                "scaleSize": 1.0,
+                "Guides": false,
+                "spin": {
+                    "enabled": true,
+                    "spinSpeed": [0.0, 0.0, -1.5]
+                }
+            }
+        }, {
+            "emitterType": 5,
+            "renderType": 0,
+            "Emitter Property": {
+                "type": 5,
+                "position": [0.0, 0.0, 0.0],
+                "rotation": [0.0, 0.0, 0.0],
+                "scale": [1.0, 1.0, 1.0],
+                "spawnRate": 1,
+                "isRegular": true,
+                "isAlwaysExist": true,
+                "emitDuration": 1,
+                "gridCount": [1, 1, 1],
+                "color": {
+                    "random": false,
+                    "min": [1.0, 1.0, 1.0, 1.0],
+                    "max": [1.0, 1.0, 1.0, 1.0]
+                },
+                "speed": {
+                    "random": false,
+                    "min": [0.0, 0.0, 0.0],
+                    "max": [0.0, 0.0, 0.0]
+                },
+                "lifeTime": {
+                    "random": false,
+                    "min": 60,
+                    "max": 120
+                },
+                "size": {
+                    "random": false,
+                    "min": 1.2999999523162842,
+                    "max": 0.20000000298023225
+                },
+                "seed": 30900
+            },
+            "ParticleEffect": [{
+                    "EffectType": "Scale Size",
+                    "scale": [17.5, 2.0, 1.0],
+                    "speed": 0.004900000058114529,
+                    "shaderName": "effect_scaleSize"
+                }],
+            "Event Handle": {},
+            "RenderProperty": {
+                "renderType": 0,
+                "animation": false,
+                "texPath": "mask.astc",
+                "texUV": [0.0, 0.0, 1.0, 1.0],
+                "texNextUV": [0.33000001311302187, 0.0, 0.33000001311302187, 1.0],
+                "texAnimationRate": 0.0,
+                "scaleSize": 1.0,
+                "Guides": false,
+                "spin": {
+                    "enabled": false,
+                    "spinSpeed": [0.0, 0.0, 1.0]
+                }
+            }
+        }]
+}
